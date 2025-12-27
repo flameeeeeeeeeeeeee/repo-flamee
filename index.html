@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио | Титовец Яна</title>
+    <!-- Подключаем Animate.css для красивых анимаций -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fdf9f5;
+            color: #333;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        header {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('file:///C:/Users/vladv/Downloads/photo_2025-12-27_18-25-13.jpg') center/cover no-repeat;
+            color: white;
+            text-align: center;
+            padding: 140px 20px;
+            position: relative;
+        }
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(212, 163, 115, 0.2);
+        }
+        header h1 {
+            font-size: 4em;
+            margin: 0;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+        header p {
+            font-size: 1.6em;
+            max-width: 800px;
+            margin: 20px auto;
+        }
+        section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h2 {
+            text-align: center;
+            font-size: 2.5em;
+            color: #d4a373;
+            margin-bottom: 50px;
+            position: relative;
+        }
+        h2::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background: #d4a373;
+            margin: 20px auto;
+        }
+        .intro {
+            text-align: center;
+            font-size: 1.2em;
+            max-width: 900px;
+            margin: 0 auto 40px;
+        }
+        .about-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+            align-items: center;
+            justify-content: center;
+        }
+        .about-photo img {
+            max-width: 100%;
+            border-radius: 50%;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.5s ease;
+        }
+        .about-photo img:hover {
+            transform: scale(1.05);
+        }
+        .section-content {
+            max-width: 900px;
+            margin: 0 auto;
+            font-size: 1.1em;
+        }
+        .subsection {
+            margin-bottom: 50px;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+        .subsection.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .subsection h3 {
+            color: #d4a373;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        .gallery-item {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: all 0.4s ease;
+        }
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        .gallery-item p {
+            padding: 20px;
+            text-align: center;
+            font-style: italic;
+            background: #f0e6dc;
+        }
+        .cta {
+            text-align: center;
+            background: linear-gradient(135deg, #f0e6dc, #fdf9f5);
+            padding: 60px;
+			</p>
+            <p>Также в свободное время я люблю смотреть фильмы и сериалы с интересными сюжетами. Чаще всего я смотрю мелодрамы и комедии, другие виды кинематографа мне не очень нравятся.</p>
+        </div>
+
+        <div class="gallery">
+            <div class="gallery-item animate__animated animate__fadeInLeft">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='white'/%3E%3Ctext x='50%25' y='50%25' font-size='20' text-anchor='middle' dy='.3em' fill='%23999'%3EФото с учёбы%3C/text%3E%3C/svg%3E" alt="Учёба">
+                <p>Момент из университета</p>
+            </div>
+            <div class="gallery-item animate__animated animate__fadeInUp">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='white'/%3E%3Ctext x='50%25' y='50%25' font-size='20' text-anchor='middle' dy='.3em' fill='%23999'%3EФото с работы%3C/text%3E%3C/svg%3E" alt="Работа">
+                <p>Рабочая атмосфера в ресторане</p>
+            </div>
+            <div class="gallery-item animate__animated animate__fadeInRight">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='white'/%3E%3Ctext x='50%25' y='50%25' font-size='20' text-anchor='middle' dy='.3em' fill='%23999'%3EСпорт / фитнес%3C/text%3E%3C/svg%3E" alt="Спорт">
+                <p>Тренировка в зале</p>
+            </div>
+            <div class="gallery-item animate__animated animate__fadeInLeft">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='white'/%3E%3Ctext x='50%25' y='50%25' font-size='20' text-anchor='middle' dy='.3em' fill='%23999'%3EПрирода / путешествия%3C/text%3E%3C/svg%3E" alt="Природа">
+                <p>Выезд на природу</p>
+            </div>
+        </div>
+
+        <h2 class="animate__animated animate__fadeIn">Цели на будущее</h2>
+        <div class="section-content animate__animated animate__fadeInUp">
+            <p>Моей главной целью в будущем является создать крепкую и дружную семью, в которой будет царить любовь, забота и уважение друг к другу.</p>
+        </div>
+
+        <div class="cta animate__animated animate__pulse animate__delay-2s">
+            <p><strong>Спасибо, что заглянули на мою страничку!</strong><br>
+            Буду рада общению — пишите в соцсети или на почту.</p>
+            <a href="mailto:your@email.com" class="btn">Написать мне</a>
+        </div>
+    </section>
+
+    <footer class="animate__animated animate__fadeInUp">
+        <p><strong>Контакты:</strong><br>
+        Email: [твой@email.com]<br>
+        Instagram: [@твой_ник]<br>
+        Telegram: [@твой_ник]</p>
+        <p>&copy; 2025 Титовец Яна. Личное портфолио.</p>
+    </footer>
+
+    <!-- Простой скрипт для анимации появления текста при скролле -->
+    <script>
+        const subsections = document.querySelectorAll('.subsection, .section-content, h2, .gallery-item, .cta');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        subsections.forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>
+border-radius: 20px;
+            margin: 80px auto;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.5s ease;
+        }
+        .cta:hover {
+            transform: scale(1.02);
+        }
+        .btn {
+            display: inline-block;
+            background-color: #d4a373;
+            color: white;
+            padding: 18px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.3em;
+            box-shadow: 0 5px 15px rgba(212,163,115,0.4);
+            transition: all 0.3s ease;
+        }
+        .btn:hover {
+            background-color: #b5895a;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(212,163,115,0.5);
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 3em;
+            }
+            .about-grid {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="animate__animated animate__fadeInDown">
+        <h1>Титовец Яна</h1>
+        <p class="animate__animated animate__fadeInUp animate__delay-1s">Студентка ИрНИТУ | Направление "Экономическая безопасность"</p>
+    </header>
+
+    <section>
+        <div class="about-grid animate__animated animate__zoomIn">
+            <div class="about-photo">
+                <img src="file:///C:/Users/vladv/Downloads/photo_2025-12-27_19-20-02.jpg">
+            </div>
+            <div class="about-text">
+                <div class="intro">
+                    <h2 class="animate__animated animate__fadeInLeft">Обо мне</h2>
+                    <p>Я — Яна Титовец, студентка 2 курса Иркутского Национального Исследовательского Технического Университета. Учусь на направлении Экономической безопасности. Это направление я выбрала, потому что еще с детства мне нравится работа, связанная со службой государству. Это направление мне очень нравится: оно сочетает экономику, право и аналитику, помогая понимать, как защищать бизнес от рисков.</p>
+                    <p>Добро пожаловать на мой сайт-портфолио, здесь вы можете прочитать интересные факты обо мне!</p>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="animate__animated animate__fadeIn">Профессиональное развитие</h2>
+        <div class="section-content">
+            <div class="subsection">
+                <h3>Основное</h3>
+                <p>Я учусь на факультете «Экономико-правовое обеспечение экономической безопасности». После получения образования я могу пойти работать в МВД, Налоговую службу и различные коммерческие компании. Впереди у меня еще 3 учебных курса, чтобы точно определить, где именно я хочу работать в будущем.</p>
+            </div>
+            <div class="subsection">
+                <h3>Дополнительное</h3>
+                <p>Сейчас я активно совмещаю учебу и работу. Я работаю официантом в ресторане сибирской кухни «Mesto vstrechi» при отеле Irkutsk City Center. Эта работа мне нравится душевной атмосферой в самом ресторане. Приятные гости и коллеги поднимают мне настроение на каждой моей смене. Опыт работы в этой сфере у меня уже полгода.</p>
+                <p>Также хочу отметить, что я была лучшим официантом месяца и меня наградили подарочным сертификатом. Как же приятно, когда начальство видит мои старания и любовь к работе!</p>
+            </div>
+        </div>
+
+        <h2 class="animate__animated animate__fadeIn">Хобби и увлечения</h2>
+        <div class="section-content animate__animated animate__fadeInUp">
+            <p>Я очень люблю активный отдых: прогулки, путешествия, выезд на природу!</p>
+            <p>Я активно занимаюсь спортом — фитнес-зал и баскетбол одни из лучших видов активного досуга для меня.
+			<p>В свободное время обожаю шоппинг: искать стильные вещи, следить за трендами и собирать идеальные образы.
+			    </p>
+            <p>Также в свободное время я люблю смотреть фильмы и сериалы с интересными сюжетами. Чаще всего я смотрю мелодрамы и комедии, другие виды кинематографа мне не очень нравятся.</p>
+        </div>
+
+        <div class="gallery">
+            <div class="gallery-item animate__animated animate__fadeInLeft">
+                <img src="file:///C:/Users/vladv/Downloads/photo_2025-12-27_19-21-54.jpg">
+                <p>Момент из университета</p>
+            </div>
+            <div class="gallery-item animate__animated animate__fadeInUp">
+                <img src="file:///C:/Users/vladv/Downloads/photo_2025-12-27_19-11-42.jpg">
+                <p>Рабочая атмосфера в ресторане</p>
+            </div>
+            <div class="gallery-item animate__animated animate__fadeInRight">
+                <img src="file:///C:/Users/vladv/Downloads/photo_2025-12-27_19-18-57.jpg">
+                <p>Тренировка в зале</p>
+            </div>
+            <div class="gallery-item animate__animated animate__fadeInLeft">
+                <img src="file:///C:/Users/vladv/Downloads/photo_2025-12-27_19-00-09.jpg">
+                <p>Выезд на природу</p>
+            </div>
+        </div>
+
+        <h2 class="animate__animated animate__fadeIn">Цели на будущее</h2>
+        <div class="section-content animate__animated animate__fadeInUp">
+            <p>Моей главной целью в будущем является создать крепкую и дружную семью, в которой будет царить любовь, забота и уважение друг к другу. 
+			<p>Но также я бы хотела: 
+            <p>✔ Добиться больших успехов в карьере по своему образованию. 
+            <p>✔ Очень много путешествовать! Я хочу побывать в Италии, Франции, Тайланде и во многих других странах мира) 
+            <p>✔ Продолжить активно заниматься спортом и попробовать другие направления активного отдыха.
+			</p>
+        </div>
+
+        <div class="cta animate__animated animate__pulse animate__delay-2s">
+            <p><strong>Спасибо, что заглянули на мою страничку!</strong><br>
+            Буду рада общению — пишите в соцсети или на почту.</p>
+            <a href="mailto:your@email.com" class="btn">Написать мне</a>
+        </div>
+    </section>
+
+    <footer class="animate__animated animate__fadeInUp">
+        <p><strong>Контакты:</strong><br>
+        Email:  @titovetsanass@yandex.ru<br>
+        Instagram: titovetsyana<br>
+        Telegram:  @titovetsyana</p>
+        <p>&copy; 2025 Титовец Яна. Личное портфолио.</p>
+    </footer>
+
+    <!-- Простой скрипт для анимации появления текста при скролле -->
+    <script>
+        const subsections = document.querySelectorAll('.subsection, .section-content, h2, .gallery-item, .cta');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        subsections.forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>
